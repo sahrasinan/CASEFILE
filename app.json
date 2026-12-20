@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "CASEFILE",
+    "slug": "casefile-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "casefile",
+    "userInterfaceStyle": "dark",
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./public/icon-192.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "baseUrl": "/CASEFILE"
+    }
+  }
+}
